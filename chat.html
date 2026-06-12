@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VendeEnCasa - Mensajes</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">VendeEnCasa</a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="chat.html" style="color: var(--primary-color);" class="nav-chat">Mensajes</a>
+            <a href="perfil.html">Mi Perfil</a>
+            <a href="login.html" class="logout-btn">Cerrar Sesión</a>
+        </nav>
+    </header>
+
+    <main class="chat-main-layout">
+        <aside class="chat-sidebar">
+            <h3>Tus Conversaciones</h3>
+            <div id="conversations-list" class="conversations-list">
+                </div>
+        </aside>
+
+        <section class="chat-window">
+            <div id="chat-header" class="chat-window-header">
+                <p class="no-chat-selected">Seleccioná un chat para empezar a negociar</p>
+            </div>
+            
+            <div id="chat-messages" class="chat-messages-area">
+                </div>
+
+            <form id="chat-input-form" class="chat-input-area" style="display: none;">
+                <input type="text" id="message-text" placeholder="Escribí un mensaje seguro para coordinar la entrega..." required autocomplete="off">
+                <button type="submit" class="btn-send">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VendeEnCasa - Proyecto Universitario Local</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>

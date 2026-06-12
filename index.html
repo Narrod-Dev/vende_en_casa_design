@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VendeEnCasa - Catálogo</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">VendeEnCasa</a>
+        <nav>
+            <a href="index.html" style="color: var(--primary-color);">Inicio</a>
+            <a href="chat.html" class="nav-chat">Mensajes</a>
+            <a href="perfil.html">Mi Perfil</a>
+            <a href="login.html" class="logout-btn">Cerrar Sesión</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="filters-section">
+            <h3>Buscador de Artículos</h3>
+            <form id="filter-form" class="filters-grid">
+                <div class="filter-group">
+                    <label>Categoría</label>
+                    <select id="filter-category">
+                        <option value="">Todas</option>
+                        <option value="Electrodomésticos">Electrodomésticos</option>
+                        <option value="Muebles">Muebles</option>
+                        <option value="Ropa">Ropa</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Ubicación</label>
+                    <select id="filter-location">
+                        <option value="">Todas las ciudades</option>
+                        <option value="Managua">Managua</option>
+                        <option value="León">León</option>
+                        <option value="Granada">Granada</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Precio Máximo ($)</label>
+                    <input type="number" id="filter-price" placeholder="Ej: 200">
+                </div>
+                <div class="filter-group btn-group">
+                    <button type="button" id="btn-limpiar" class="btn-secondary">Limpiar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="products-section">
+            <h2 id="catalog-title">Artículos Disponibles</h2>
+            <div id="products-grid" class="products-grid">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VendeEnCasa - Proyecto Universitario Local</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/catalogo.js"></script>
+</body>
+</html>

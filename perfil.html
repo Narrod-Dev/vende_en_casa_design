@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VendeEnCasa - Mi Perfil</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/perfil.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">VendeEnCasa</a>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="chat.html" class="nav-chat">Mensajes</a>
+            <a href="perfil.html" style="color: var(--primary-color);">Mi Perfil</a>
+            <a href="login.html" class="logout-btn">Cerrar Sesión</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="profile-layout">
+            <section class="profile-card">
+                <div class="avatar-simulado">👤</div>
+                <h2 id="user-name">Cargando...</h2>
+                <p id="user-email">correo@vende.com</p>
+                <div class="user-badge" id="user-role">USER</div>
+                
+                <hr>
+                
+                <div class="reputation-box">
+                    <h3>Tu Reputación</h3>
+                    <div class="stars" id="reputation-stars">⭐⭐⭐⭐★</div>
+                    <p id="reputation-text">(4.0 de 5 estrellas basado en valoraciones locales)</p>
+                </div>
+            </section>
+
+            <section class="content-area" id="dynamic-content-area">
+                <h3>Tus Publicaciones Históricas</h3>
+                <div class="publications-list" id="my-publications">
+                    <p style="color: #718096;">No has subido ningún artículo para la venta todavía.</p>
+                </div>
+            </section>
+        </div>
+
+        <div id="rating-modal" class="modal-overlay" style="display: none;">
+            <div class="modal-card">
+                <h3>Calificar Operación</h3>
+                <p id="modal-target-text">¿Cómo calificarías tu interacción con el vendedor?</p>
+                
+                <form id="rating-form">
+                    <div class="form-group-rating">
+                        <label>Puntuación (Estrellas):</label>
+                        <select id="rating-score" required>
+                            <option value="5">⭐⭐⭐⭐⭐ (Excelente trato)</option>
+                            <option value="4">⭐⭐⭐⭐☆ (Bueno, coordinado)</option>
+                            <option value="3">⭐⭐⭐☆☆ (Regular, con demoras)</option>
+                            <option value="2">⭐⭐☆☆☆ (Malo)</option>
+                            <option value="1">⭐☆☆☆☆ (Pésimo / Inseguro)</option>
+                        </select>
+                    </div>
+                    <div class="form-group-rating">
+                        <label>Reseña / Comentario Breve:</label>
+                        <textarea id="rating-comment" placeholder="Escribí un comentario sobre la seguridad y estado del producto..." required></textarea>
+                    </div>
+                    <div class="modal-actions">
+                        <button type="submit" class="btn-submit-rating">Guardar Valoración</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VendeEnCasa - Proyecto Universitario Local</p>
+    </footer>
+
+    <script src="js/datos.js"></script>
+    <script src="js/perfil.js"></script>
+</body>
+</html>
